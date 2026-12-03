@@ -1,7 +1,7 @@
 /* Hallmark · shape: Marquee Hero · genre: atmospheric · theme: Kiln (deal 1/3, seed normblick-high-tech-legal-tech-fb5e·9e43d19b·2026-12-03·r0) · job: try · draw: b2bf84
- * hero: Settled · nav: edge-aligned · footer: colophon block · imagery: the product · signature: live OCR lens bench on obsidian · kiln: ember
- * axes: dark/high-contrast-serif/warm · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, cut multi-paragraph body copy down to one sharp fact per slot and split FAQ from pricing */
+ * hero: Settled · nav: edge-aligned · footer: colophon block · imagery: the product · signature: live OCR lens bench on warm parchment and obsidian · kiln: bisque · modes: light+dark
+ * axes: light/high-contrast-serif/warm · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, dual light+dark parity using Kiln bisque as default light ground and ember obsidian for OS dark mode */
 /* Hallmark · waive 47b · one interactive bench frame modelling the macOS OCR lens capture · the optical lens overlay on a legal PDF is the product being tried */
 
 /* Layer scale: base 1 · dropdown 100 · sticky-nav 300 · modal native top layer · skip 600 */
@@ -320,7 +320,7 @@ kbd {
 .gallery-controls button {
   min-height: 44px;
   padding: 0 var(--space-lg);
-  border: 0;
+  border: var(--rule-hair) solid transparent;
   border-radius: var(--radius-pill);
   background: transparent;
   color: var(--color-muted);
@@ -335,7 +335,8 @@ kbd {
 }
 
 .gallery-controls button[aria-selected="true"] {
-  background: var(--color-paper-3);
+  background: var(--color-paper);
+  border-color: var(--color-rule);
   color: var(--color-ink);
 }
 

@@ -134,7 +134,7 @@
       event.preventDefault();
       trigger = link;
       const preview = link.querySelector('img') || link.closest('figure')?.querySelector('img');
-      const src = link.href;
+      const src = preview?.currentSrc || link.href;
       viewport.classList.toggle('result-snapshot', src.includes('ergebnis-hell'));
       dialog.querySelector('#dialog-title').textContent = link.dataset.title || 'App-Aufnahme';
       dialog.querySelector('#dialog-caption').textContent = link.dataset.caption || preview?.alt || '';

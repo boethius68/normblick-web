@@ -19,9 +19,9 @@ if ($konfig && $sessionId !== '') {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light dark">
 <title>Normblick Pro freigeschaltet</title>
-<link rel="stylesheet" href="/assets/tokens.css?v=7eafa235f95b">
+<link rel="stylesheet" href="/assets/tokens.css?v=429413069776">
 <link rel="stylesheet" href="/assets/base.css?v=4552fec622df">
 <style>
   body { padding: var(--space-lg); }
