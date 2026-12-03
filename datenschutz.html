@@ -47,6 +47,12 @@
   <p>In der App aus dem Mac App Store können Sie das optionale Pro-Jahresabo abschließen. Apple wickelt Kauf und Wiederherstellung über StoreKit ab. Luneq Studio erhält keine Zahlungsdaten. Für Normblick benötigen Sie kein eigenes Benutzerkonto.</p>
   <p>Normblick prüft die von Apple bestätigte Pro-Berechtigung. Dazu verarbeitet die App die Produktkennung und Angaben zur Gültigkeitsdauer der Berechtigung, zu einem möglichen Widerruf und gegebenenfalls zu einer Gnadenfrist. Die Direktversion von dieser Website bietet die kostenlose Grundsammlung und prüft vorhandene Berechtigungen. Neue Pro-Käufe sind in der App-Store-Version möglich.</p>
 </section>
+<section id="windows" class="content-section">
+  <h2>Normblick für Windows und Kauf über Stripe</h2>
+  <p>Auch unter Windows verarbeitet Normblick Bildschirmausschnitte, Texterkennung (lokale Windows-OCR), Normsuche, Verlauf, gemerkte Normen und die kostenlose Lupennutzung vollständig lokal auf Ihrem PC. Die App baut im laufenden Betrieb keine eigenen Netzwerkverbindungen auf, benötigt kein Benutzerkonto und verwendet keine Telemetrie. Manuell gespeicherte Fehlerberichte verbleiben lokal im Berichtsordner der App; ein Versand per E-Mail erfolgt nur, wenn Sie diesen selbst auslösen.</p>
+  <p>Wenn Sie optional das Jahresabo <strong>Normblick Pro</strong> für Windows erwerben, öffnen Sie über Ihren Browser unseren Bestellweg auf <code>normblick.luneq.eu/windows/pro</code>, der an den Zahlungsdienstleister Stripe Payments Europe, Limited (Irland) weiterleitet. Für Vertragsabwicklung, Rechnungsstellung und Ausstellung Ihres Lizenzschlüssels verarbeiten wir Name, E-Mail-Adresse, Bestellkennung, Produktstufe, Platzzahl und Gültigkeitsdauer (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO; gesetzliche Aufbewahrungspflichten nach Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;c DSGVO). Zahlungsdaten wie Karten- oder Bankangaben verarbeitet ausschließlich Stripe; weitere Informationen finden Sie in der <a href="https://stripe.com/de/privacy" rel="noopener">Datenschutzerklärung von Stripe</a>.</p>
+  <p>Nach erfolgreicher Zahlung erzeugt unser Server bei Hostinger einen kryptografisch signierten Offline-Lizenzschlüssel (<code>NB1…</code>), stellt ihn auf der Bestätigungsseite sowie per E-Mail bereit und speichert die Zuordnung zur Bestellkennung idempotent außerhalb des öffentlichen Webverzeichnisses. Die Windows-App prüft den eingegebenen Lizenzschlüssel ausschließlich lokal ohne Internetverbindung.</p>
+</section>
 <section class="content-section">
   <h2>Kostenlose Lupennutzung</h2>
   <p>Für die sieben Tage unbegrenzter kostenloser Lupennutzung und das anschließende Freikontingent von zehn erfolgreichen Bildschirm-Nachschlägen pro lokalem Kalendertag speichert Normblick den ersten Start, den Kalendertag und die Anzahl erfolgreicher Bildschirm-Nachschläge lokal auf Ihrem Mac. Diese Angaben werden nicht an Luneq Studio übermittelt. Bildschirmtexte werden dafür nicht gespeichert oder übertragen. Die kostenlose Lupenwoche ist kein Probeabo und löst keine Zahlung aus.</p>
@@ -79,7 +85,7 @@
 
       <section class="content-section" data-od-id="legal-datenschutz-5">
         <h2 data-od-id="legal-heading-datenschutz-5">Stand</h2>
-        <p>18. November 2026</p>
+        <p>3. Dezember 2026</p>
       </section>
 
 
