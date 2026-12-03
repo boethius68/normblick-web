@@ -19,15 +19,21 @@ if ($konfig && $sessionId !== '') {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 <title>Normblick Pro freigeschaltet</title>
+<link rel="stylesheet" href="/assets/tokens.css?v=7eafa235f95b">
+<link rel="stylesheet" href="/assets/base.css?v=4552fec622df">
 <style>
-  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #F2EDE7; color: #29241F; }
-  .karte { max-width: 600px; margin: 56px auto; background: #FFFDFB; border: 1px solid #DAD5CE; border-radius: 16px; padding: 32px; box-shadow: 0 12px 28px rgba(31,25,18,.08); }
-  h1 { margin: 0 0 8px; font-size: 24px; color: #1F1C1C; }
-  p { line-height: 1.55; color: #5C544D; }
-  .knopf { display: inline-block; padding: 11px 18px; border-radius: 9px; background: #B3262B; color: #fff; text-decoration: none; font-weight: 600; border: 0; cursor: pointer; }
-  .sekundaer { background: #F7F4EF; color: #29241F; border: 1px solid #DAD5CE; margin-left: 8px; }
-  textarea { width: 100%; height: 92px; margin: 14px 0; padding: 10px; font-family: Consolas, monospace; font-size: 12px; border: 1px solid #DAD5CE; border-radius: 9px; background: #F7F4EF; box-sizing: border-box; }
+  body { padding: var(--space-lg); }
+  .karte { max-width: 620px; margin: var(--space-2xl) auto; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); padding: var(--space-xl); box-shadow: var(--shadow-card); }
+  h1 { margin: 0 0 var(--space-sm); font-size: var(--text-2xl); color: var(--color-ink); }
+  p { line-height: 1.6; color: var(--color-ink-2); }
+  p + p { margin-top: var(--space-md); }
+  .knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); text-decoration: none; font-weight: 500; border: 0; cursor: pointer; }
+  .knopf:hover { background: var(--color-accent-hover); }
+  .sekundaer { background: transparent; color: var(--color-ink); border: var(--rule-hair) solid var(--color-rule); margin-left: var(--space-xs); }
+  .sekundaer:hover { background: var(--color-paper-3); }
+  textarea { width: 100%; height: 96px; margin: var(--space-md) 0; padding: var(--space-sm); font-family: var(--font-outlier); font-size: var(--text-sm); color: var(--color-ink); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-well); background: var(--color-paper); box-sizing: border-box; }
 </style>
 </head>
 <body>
