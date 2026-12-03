@@ -246,16 +246,16 @@
 
 .catalog-filters input,
 .catalog-filters select {
-  display: block;
   width: 100%;
   min-width: 0;
-  min-height: 48px;
+  height: 48px;
   padding: var(--space-xs) var(--space-md);
   background: var(--color-paper);
   color: var(--color-ink);
   border: var(--rule-hair) solid var(--color-rule);
   border-radius: var(--radius-well);
   font-size: var(--text-md);
+  line-height: 1.2;
 }
 
 .catalog-filters input::placeholder {
