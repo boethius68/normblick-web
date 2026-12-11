@@ -392,6 +392,48 @@ kbd {
   font-weight: 500;
 }
 
+/* Demo Video Card (echte Aufnahme am Urteil) */
+.video-card {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-md);
+  border-radius: var(--radius-card);
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+  border: var(--rule-hair) solid var(--color-rule);
+  padding: var(--space-lg);
+}
+
+.demo-video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 620px;
+  margin-inline: auto;
+  border-radius: var(--radius-well);
+  background: var(--color-paper);
+  box-shadow: 0 12px 32px rgba(41, 36, 31, 0.08);
+}
+
+.video-card figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-lg);
+  padding-top: var(--space-sm);
+  border-top: var(--rule-hair) solid var(--color-rule);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.video-card figcaption strong {
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
 /* Section 4: Monumental Scale Numbers (3 columns with hairlines) */
 .figures-grid {
   display: grid;
