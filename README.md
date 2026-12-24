@@ -14,7 +14,7 @@ Notarisierungsdienst ist keine App-Store-Einreichung und keine Veröffentlichung
 
 Die Website verlinkt vorrangig auf [Normblick 1.1 im Mac App Store](https://apps.apple.com/de/app/normblick/id6824618858). Die Grundsammlung ist dauerhaft kostenlos. Das optionale Pro-Jahresabo kostet im deutschen Store 4,99 € pro Jahr.
 
-Der separate Direktdownload liefert weiterhin die signierte und notarisierte Version 1.0 (Build 14) mit Free-Grundsammlung. Neue Pro-Abos werden in der App-Store-Fassung abgeschlossen. Support: `studio@luneq.eu`.
+Der separate Direktdownload liefert die signierte und notarisierte Version 1.2 (Build 20) mit Bestand Dezember 2026 und Free-Grundsammlung. Neue Pro-Abos werden in der App-Store-Fassung abgeschlossen. Support: `studio@luneq.eu`.
 
 ## Aufbau
 
